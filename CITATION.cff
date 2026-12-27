@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these results or the accompanying verification script."
+title: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
+type: software
+authors:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+date-released: "2026-12-28"
+repository-code: "https://github.com/zxcipo753/zero-extension-tight-gap-euler-genus-planarizing-deletions"
+keywords:
+  - 0-Extension
+  - integrality gaps
+  - Euler genus
+  - planarizing vertex deletion
+  - earthmover relaxation
+  - metric relaxation
+preferred-citation:
+  type: unpublished
+  title: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
+  authors:
+    - given-names: Qian
+      family-names: Peng
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - given-names: Peiwei
+      family-names: Wu
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+  year: 2026
+  month: 12
+  date-released: "2026-12-28"
+  notes: "Preprint"
+  url: "https://github.com/zxcipo753/zero-extension-tight-gap-euler-genus-planarizing-deletions"
