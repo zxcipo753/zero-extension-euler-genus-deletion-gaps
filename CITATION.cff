@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the preprint when using these results or the accompanying verification script."
+message: "Please cite the preprint when using these results, the verification script or the Lean 4 companion."
 title: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
 type: software
 authors:
@@ -11,7 +11,7 @@ authors:
     family-names: Wu
     orcid: "https://orcid.org/0009-0008-3096-1669"
 date-released: "2026-12-28"
-repository-code: "https://github.com/zxcipo753/zero-extension-tight-gap-euler-genus-planarizing-deletions"
+repository-code: "https://github.com/zxcipo753/zero-extension-euler-genus-deletion-gaps"
 keywords:
   - 0-Extension
   - integrality gaps
@@ -33,4 +33,4 @@ preferred-citation:
   month: 12
   date-released: "2026-12-28"
   notes: "Preprint"
-  url: "https://github.com/zxcipo753/zero-extension-tight-gap-euler-genus-planarizing-deletions"
+  url: "https://doi.org/10.5281/zenodo.25698902"

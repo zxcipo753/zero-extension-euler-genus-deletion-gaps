@@ -26,6 +26,10 @@ Theorem 1.1 states the full quantifiers. Sections 2–4 prove the rounding bound
 
 The lower-bound construction comes from Q. Peng and P. Wu, [A tight Ω(log k / log log k) integrality gap for the earthmover and metric relaxations of 0-Extension](https://doi.org/10.5281/zenodo.25696551), Zenodo, December 28, 2026 ([v1.0.1](https://doi.org/10.5281/zenodo.25697969)). The present manuscript includes the proof and all references in one LaTeX file.
 
+## Lean 4 companion
+
+The [Zenodo record](https://doi.org/10.5281/zenodo.25698902) includes `ZeroExt-Lean4-verified.tar`. Extract it into an empty directory. Start with `SCOPE.md` for the finite probability and ribbon graph models, then read `README.md` for the toolchain and replay instructions. The main declaration is `ZeroExt.thm_main`. The archive has its own checksum manifest.
+
 ## Reproduction
 
 From the directory containing this file, run the following commands to build the preprint and run the finite checks.

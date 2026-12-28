@@ -13,7 +13,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "For 0-Extension with exactly k terminals, both the earthmover and metric relaxations have worst-case integrality gap of order 1 + log(2 + m) / log(2 + log(2 + m)). Here m is the minimum of k and the Euler genus budget g or the planarizing vertex deletion budget p. The result holds for the cost graph, a graph realizing the terminal metric, or both, and extends to simultaneous budgets. The proof combines rounding near shortest paths with a sparse recursive lift construction. The preprint includes all supporting proofs and is accompanied by a deterministic Python script for finite checks. The general dependence on a growing excluded clique remains open.",
+  "description": "For 0-Extension with exactly k terminals, both the earthmover and metric relaxations have worst-case integrality gap of order 1 + log(2 + m) / log(2 + log(2 + m)). Here m is the minimum of k and the Euler genus budget g or the planarizing vertex deletion budget p. The result holds for the cost graph, a graph realizing the terminal metric, or both, and extends to simultaneous budgets. The proof combines rounding near shortest paths with a sparse recursive lift construction. The preprint includes all supporting proofs and is accompanied by a deterministic Python script for finite checks and a Lean 4 companion for the budget theorem. The general dependence on a growing excluded clique remains open.",
   "keywords": [
     "0-Extension",
     "integrality gaps",
@@ -23,5 +23,5 @@
     "metric relaxation"
   ],
   "language": "eng",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

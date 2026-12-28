@@ -1306,6 +1306,16 @@ covers it. Using \(\ee<3\) gives
 For \(b>1/\lambda\) the asserted bound already exceeds one.
 \end{proof}
 
+\section*{Formalization}
+The Lean 4 companion \texttt{ZeroExt-Lean4-verified.tar} proves
+the budget theorem for both relaxations, including simultaneous
+budgets and the pointwise bound at \(P=0\).
+It uses finite probability laws, signed ribbon graphs for Euler
+genus and genus zero for planarity. The comparison with closed
+surfaces is outside the formal proof. The companion's
+\texttt{SCOPE.md} describes differences in the intermediate
+arguments, including the finite shift rule used for Lemma~\ref{lem:band}.
+
 \section*{Verification}
 The accompanying \texttt{verify.py} uses integer and rational arithmetic.
 It checks, among other examples, signed surface embeddings, shared
@@ -1315,7 +1325,7 @@ denominator-six grid. The existence of lifts for large parameters,
 the uniform induction and the surface argument are proved analytically.
 
 \section*{Author contributions and AI disclosure}
-Qian Peng and Peiwei Wu conceived the research program, shaped the theoretical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the theoretical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{99}
 
