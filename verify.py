@@ -1,6 +1,6 @@
-"""Deterministic finite checks for the 0-Extension budget theorems.
+"""Deterministic finite checks for the proof of the 0-Extension budget theorem.
 
-Run with OMP_NUM_THREADS=1 python3 -IB -W error verify.py.
+Run with python3 -B -W error verify.py.
 All computation uses integers and fractions. The small graphs exercise
 identities in the proofs. The asymptotic existence arguments are analytic.
 """

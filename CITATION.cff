@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the preprint when using these results, the verification script or the Lean 4 companion."
 title: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
 type: software
+version: "1.1.0"
 authors:
   - given-names: Qian
     family-names: Peng

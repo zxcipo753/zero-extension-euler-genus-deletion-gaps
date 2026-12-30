@@ -2,6 +2,9 @@
   "title": "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-28",
   "creators": [
     {
@@ -13,7 +16,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "For 0-Extension with exactly k terminals, both the earthmover and metric relaxations have worst-case integrality gap of order 1 + log(2 + m) / log(2 + log(2 + m)). Here m is the minimum of k and the Euler genus budget g or the planarizing vertex deletion budget p. The result holds for the cost graph, a graph realizing the terminal metric, or both, and extends to simultaneous budgets. The proof combines rounding near shortest paths with a sparse recursive lift construction. The preprint includes all supporting proofs and is accompanied by a deterministic Python script for finite checks and a Lean 4 companion for the budget theorem. The general dependence on a growing excluded clique remains open.",
+  "description": "For 0-Extension with exactly k terminals, the earthmover and metric relaxations both have worst-case integrality gap of order F(m) = 1 + log(2 + m) / log(2 + log(2 + m)). Take the minimum of k and all imposed structural parameters on the input graph and on a single host realizing the terminal metric. Euler genus at most g and deletion of at most p vertices to planarity contribute g and p respectively. Deleting at most p vertices to leave components of Euler genus at most g contributes p + g. The same order holds for a tree decomposition of fixed adhesion with this genus bound on each torso. Constants may depend on the adhesion bound. The proof combines local choices along shortest paths with rounding in intrinsic component metrics. With terminal aspect ratio at most R, the respective orders are min{F(m), sqrt(R)} and min{F(m), R}. The Lean 4 companion covers Theorem 1.1 in a finite ribbon graph model with finite probability laws.",
   "keywords": [
     "0-Extension",
     "integrality gaps",
@@ -22,6 +25,12 @@
     "earthmover relaxation",
     "metric relaxation"
   ],
-  "language": "eng",
-  "version": "1.0.1"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/zero-extension-euler-genus-deletion-gaps",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
 }
