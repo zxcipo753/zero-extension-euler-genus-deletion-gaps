@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ZeroExtChallenge",
+  "solution_module": "ZeroExtSolution",
+  "theorem_names": [
+    "ZeroExt.thm_main",
+    "ZeroExt.thm_main_eulerGenus",
+    "ZeroExt.thm_main_planarizingSet",
+    "ZeroExt.thm_main_upper_pointwise",
+    "ZeroExt.thm_main_lower_witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

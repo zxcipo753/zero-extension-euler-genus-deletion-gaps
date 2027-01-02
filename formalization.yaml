@@ -1,0 +1,225 @@
+version: v0.4
+project:
+  name: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
+  description: >-
+    For 0-Extension with exactly k ≥ 2 terminals, let I, E and P be the integral,
+    earthmover and metric optima. The cost graph and a single host realizing the
+    terminal metric may each have independent upper bounds on Euler genus and on
+    the number of vertex deletions needed for planarity. Let m be the minimum of
+    k and all active bounds, including zeros. With no bounds, m = k. In the
+    signed ribbon-graph model, genus at most g requires an embedding with
+    Euler defect at most g. A deletion bound requires a planar induced
+    remainder, where planarity means an embedding of defect zero.
+    For F(x) = 1 + log₂(2 + x) / log₂(2 + log₂(2 + x)), the suprema Gap_E of
+    I/E and Gap_P of I/P over positive denominators satisfy
+    c₀ F(m) ≤ Gap_E ≤ Gap_P ≤ 112,000,000 F(m)
+    with an absolute c₀ > 0. Every feasible pair satisfies I ≤ 112,000,000 F(m) P
+    even at P = 0, with no additive error. For every specification one pair
+    meets all bounds with P, E > 0 and I/E ≥ c₀ F(m). The proof also gives
+    I ≤ 432 F(k) P without structural constraints and a planar partition
+    estimate with coefficient 24,000. The equivalence with closed topological
+    surfaces and the continuous shift formulation of Lemma 2.1 lie outside
+    Lean. The proof samples finitely many shifts with interval-length weights.
+  authors:
+    - name: Qian Peng
+      orcid: "0009-0009-2486-2485"
+    - name: Peiwei Wu
+  responsible_maintainers:
+    - Qian Peng
+  license: MIT
+  license_note: >-
+    The authors Qian Peng and Peiwei Wu explicitly release this Lean 4
+    repository (both the 17 proof modules from the companion archive and the
+    comparison files) under the MIT License in LICENSE; the companion Zenodo
+    deposit retains CC BY 4.0.
+
+classification:
+  arxiv: [cs.DS, cs.DM, math.CO]
+  msc2020: ["68W25", "05C10", "68R10"]
+
+sources:
+  - type: paper
+    title: "Tight integrality gaps for 0-Extension under Euler genus and planarizing vertex deletion budgets"
+    authors: [Qian Peng, Peiwei Wu]
+    id: "doi:10.5281/zenodo.25704987"
+    location: "Zenodo v1.0.1 (28 December 2026), Theorem 1.1 and equation (3), §§1–8 and Appendix A"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      The five selected declarations give the combined result, the two individual
+      clauses, the pointwise bound and a common lower witness. The model and the
+      finite shift rule follow the companion described after Appendix A. The
+      Section 9 examples are outside the selection. The concept DOI is
+      10.5281/zenodo.25698902. The authors Qian Peng and Peiwei Wu explicitly
+      release the Lean 4 formalization in this repository (including the
+      adapted proof modules and comparison files) under the MIT License in
+      LICENSE, while Zenodo retains CC BY 4.0 for the deposit.
+  - type: paper
+    title: "A tight Ω(log k / log log k) integrality gap for the earthmover and metric relaxations of 0-Extension"
+    authors: [Qian Peng, Peiwei Wu]
+    id: "doi:10.5281/zenodo.25697969"
+    location: "Zenodo v1.0.1 (28 December 2026), Theorem 1, §§2–9. Cited as PW in §§1 and 5 of the budget paper."
+    relationship: adapts
+    author_endorsement: participated
+    note: >-
+      Theorem 1 gives Ω(log k / log log k) for both gaps for every sufficiently
+      large k. The budget paper adapts the lift and stopped descent in §§6–8,
+      bounds both graph sizes in Proposition 5.1 and pads to exactly k in §5.
+      The unrestricted rate alone does not establish the matching lower
+      bound under simultaneous restrictions.
+  - type: paper
+    title: "A tight Ω(log k / log log k) integrality gap for the earthmover and metric relaxations of 0-Extension"
+    authors: [Qian Peng, Peiwei Wu]
+    id: "doi:10.5281/zenodo.25711445"
+    location: "Zenodo v1.1.1 (28 December 2026), Theorems 1 and 8, §10"
+    relationship: background
+    author_endorsement: participated
+    note: >-
+      Later version of the general-gap paper. Theorem 8 caps terminal aspect
+      ratio at R and gives different rates for the two relaxations. The five
+      selections here impose graph budgets only. The budget manuscript cites
+      v1.0.1. Both versions belong to concept DOI 10.5281/zenodo.25696550.
+  - type: paper
+    title: "An improved approximation algorithm for the 0-extension problem"
+    authors: [Jittat Fakcharoenphol, Chris Harrelson, Satish Rao, Kunal Talwar]
+    id: "https://dblp.org/rec/conf/soda/FakcharoenpholHRT03"
+    location: "SODA 2003, pp. 257–265, §5, Theorem 5.1. Cited as FHRT in §§1–2."
+    relationship: adapts
+    note: >-
+      The O(log k / log log k) metric LP rounding argument motivates the
+      scale and permutation choices. Section 2 uses finite laws to prove
+      I ≤ 432 F(k) P (general_bound), then §3 counts local lists near
+      geodesics. The formalization makes no running-time claim.
+  - type: paper
+    title: "Cops, Robbers, and Threatening Skeletons: Padded Decomposition for Minor-Free Graphs"
+    authors: [Ittai Abraham, Cyril Gavoille, Anupam Gupta, Ofer Neiman, Kunal Talwar]
+    id: "arXiv:1311.3048"
+    location: "arXiv v2 (2021), Theorems 3 and 4, §§4 and 7. Cited as AGGNT in §1 and Appendix A."
+    relationship: adapts
+    note: >-
+      Theorem 3 gives O(r) padding for graphs excluding a K_r minor.
+      Appendix A adapts the skeleton argument to planar graphs. The recursive
+      potential gives the closed-ball cut bound 24,000 b / D* in lem_planar.
+      The separate O(log g) padding result for genus g in Theorem 4 is
+      context. The budget proof uses local rounding along shortest paths.
+  - type: paper
+    title: "Extending Lipschitz functions via random metric partitions"
+    authors: [James R. Lee, Assaf Naor]
+    id: "doi:10.1007/s00222-004-0400-5"
+    location: "Inventiones Mathematicae 160 (2005), pp. 59–95, cited as LN in §1"
+    relationship: background
+    note: "Random metric partitions yield Lipschitz extension bounds via gentle partitions of unity. No such extension theorem is invoked here."
+  - type: paper
+    title: "The metric relaxation for 0-extension admits an Ω(log^(2/3) k) gap"
+    authors: [Roy Schwartz, Nitzan Tur]
+    id: "doi:10.1145/3406325.3451071"
+    location: "STOC 2021, pp. 1601–1614, Theorem 1.1 (arXiv:2104.11670). Cited as ST in §1."
+    relationship: adapts
+    note: >-
+      The Ω((log k)^(2/3)) result concerns the metric relaxation. The lower
+      construction adapts the expander extension idea via Peng–Wu v1.0.1
+      (proof strategy in §1). Sections 6–8 use recursive matching lifts and
+      a stopped descent. The earlier gap inequality is not a premise.
+  - type: paper
+    title: "Almost Tight Hardness of Approximation for 0-Extension"
+    authors: [Qingyun Chen, Weihao Zhu]
+    id: "arXiv:2611.33928"
+    location: "November 2026, Theorem 1 and §§3–6. Cited as CZ in §1."
+    relationship: adapts
+    note: >-
+      Theorem 1 gives Ω_ε((log k)^(1−ε)) for the earthmover relaxation for
+      fixed 0 < ε < 1 and arbitrarily large k. Via Peng–Wu v1.0.1, §1, the
+      construction adapts small-set partitions and measures on clouds of
+      vertices. Small balls and stopping control losses as the height grows.
+      The proof uses neither the fixed-exponent estimate nor a hardness result.
+  - type: paper
+    title: "How to Protect Yourself from Threatening Skeletons: Optimal Padded Decompositions for Minor-Free Graphs"
+    authors: [Jonathan Conroy, Arnold Filtser]
+    id: "arXiv:2504.00278"
+    location: "2025, cited as CF in §1"
+    relationship: background
+    note: "The O(log r) padding bound for graphs excluding a K_r minor is a comparison. Appendix A proves the planar estimate internally."
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25704987"
+    relationship: builds-on
+    note: >-
+      ZeroExt-Lean4-verified.tar in this release contains the same 17 proof
+      modules. This project preserves those sources and adds the standalone
+      statement and solution interfaces. The non-module Statements.lean
+      inventory driver is omitted.
+  - id: "doi:10.5281/zenodo.25697969"
+    relationship: adapts
+    note: >-
+      The v1.0.1 Gap companion proves a conditional family comparison. Its
+      SCOPE.md identifies missing lift estimates and partition inputs.
+      ZeroExt shares finite-law and local-lemma arguments and constructs
+      the required family and partitions here. It does not import Gap.
+  - id: "doi:10.5281/zenodo.25711445"
+    relationship: other
+    note: >-
+      The later Gap companion covers eight numbered results including the
+      aspect-ratio theorem. Its SCOPE.md credits the genus and deletion
+      development for the finite band and radius arguments in Round.general.
+      That adaptation runs from this work to the companion. Neither Gap
+      archive is a dependency. No claim of independent implementation is made.
+
+scope:
+  selected: >-
+    ZeroExt.thm_main, ZeroExt.thm_main_eulerGenus, ZeroExt.thm_main_planarizingSet,
+    ZeroExt.thm_main_upper_pointwise and ZeroExt.thm_main_lower_witness.
+    Gap_E and Gap_P take suprema of I/E and I/P over positive denominators
+    respectively. The two single-budget clauses require at least one active
+    graph and use the same bound if both are active. The general specification
+    also allows unequal or absent bounds. Hosts may contain extra vertices.
+    The input restriction includes edges with weight zero.
+  interpretation: >-
+    A signed rotation on the graph's own edges must have Euler defect
+    2c − |V| + |E| − f at most the genus budget. Here c counts connected
+    components and f counts boundary orbits plus isolated vertices.
+    Planarity means genus at most zero. Deleting at most p vertices must
+    leave a planar induced subgraph. Costs use infima and the upper proof
+    works for every feasible pseudometric without requiring an optimizer.
+  constants: >-
+    C₀ = 112,000,000 and c₀ = min(c₁/9, 1/F(101 U(q) + 101)) are fixed
+    before the budgets. ZeroExtChallenge.lean defines c₁, U and q as
+    c1Const, envelopeU and qConst. The additive 1 belongs to F. The factors
+    432 for unrestricted rounding and 24,000 for planar partitions are
+    library estimates outside the five selected conclusions.
+  proof_variants: >-
+    Lemma 2.1 samples interval midpoints with exact length weights. The far-host
+    rule uses finitely many trials and a controlled fallback. The large-budget
+    construction uses floor(m/101). Equation (11) is encoded by sampling tags
+    and (21) by a recursive potential estimate. Neither display is a separate
+    assertion of the literal probability formula.
+  permitted_axioms: [propext, Quot.sound, Classical.choice]
+known_gaps:
+  - Equivalence of signed ribbon embeddings with embeddings in connected closed topological surfaces, including handle and crosscap descriptions, is outside Lean.
+  - The finite law in Lemma 2.1 does not establish the continuous uniform shift assertion for arbitrary shift-dependent rules.
+  - The selected results do not assert LP attainment, exact best constants, equality of the gaps, LP separation, running time, hardness or a sharp bound for general excluded clique minors.
+  - Novelty and priority have not been established.
+
+automation:
+  methods:
+    - method: manual
+      tool_setup: "Qian Peng and Peiwei Wu set the research direction and proof strategy and reviewed the manuscript and formalization scope."
+    - method: agent
+      models: [Antigravity, Codex]
+      tool_setup: "Antigravity and Codex assisted with proof exploration, Lean 4 formalization, verification scripts and manuscript drafting."
+    - method: agent
+      models: [Codex]
+      tool_setup: "Codex prepared the comparison modules and metadata and reviewed the statements, mathematical sources, archive evidence and packaging."
+review:
+  status: agent-reviewed
+  reviewers: [Codex]
+  notes: >-
+    The authors report reviewing the manuscript and formalization scope.
+    Codex compared all five statements with the manuscript and proof sources.
+    The supplied Colab run is attributed to commit
+    21ab321e2ee4c759211541e9b7c36e12108abfcf. The log itself omits the SHA.
+    Both builds and lake comparator --paranoid exited 0. All six kernels
+    accepted. con-leche and con-ron each reported 31,873 declarations
+    (--verified) and lean4lean reported 31,870. The run used
+    --inadvisably-no-sandbox and explicitly warned that it was untrustworthy.
+    This is preliminary evidence for that commit. No independent peer
+    review, protected Palomar verification or registration is claimed.
